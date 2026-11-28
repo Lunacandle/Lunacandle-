@@ -1,2 +1,0 @@
-# Lunacandle-
-Candle Online Shop
